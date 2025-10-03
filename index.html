@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TasteBite Restaurant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">TasteBite</div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#reservations" class="btn-reserve">Reserve Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Welcome to TasteBite</h1>
+      <p>Authentic Italian cuisine in the heart of the city</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn primary">View Menu</a>
+        <a href="#reservations" class="btn secondary">Make Reservation</a>
+      </div>
+      <div class="hero-info">
+        <div class="info-item">
+          <span class="icon">📍</span>
+          <span>123 Main Street, Downtown</span>
+        </div>
+        <div class="info-item">
+          <span class="icon">🕒</span>
+          <span>Open Daily 11AM - 10PM</span>
+        </div>
+        <div class="info-item">
+          <span class="icon">📞</span>
+          <span>(555) 123-4567</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <h2>Our Menu</h2>
+      
+      <h3 class="menu-category-title">Appetizers</h3>
+      <div class="menu-items">
+        <div class="menu-card">
+          <img src="images/pizza.jpg" alt="Margherita Pizza">
+          <div class="card-content">
+            <h3>Margherita Pizza</h3>
+            <p>Fresh mozzarella, tomato sauce, basil, extra virgin olive oil</p>
+            <div class="price-order">
+              <span class="price">$16.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <img src="images/burgar.jpg" alt="Garlic Bread">
+          <div class="card-content">
+            <h3>Garlic Bread</h3>
+            <p>Crispy bread with roasted garlic, herbs, and parmesan cheese</p>
+            <div class="price-order">
+              <span class="price">$8.99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="menu-category-title">Main Course</h3>
+      <div class="menu-items">
+        <div class="menu-card">
+          <img src="images/pasta.jpg" alt="Creamy Alfredo">
+          <div class="card-content">
+            <h3>Fettuccine Alfredo</h3>
+            <p>Fresh pasta with creamy parmesan sauce and grilled chicken</p>
+            <div class="price-order">
+              <span class="price">$18.99</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <img src="images/burgar.jpg" alt="Gourmet Burger">
+          <div class="card-content">
+            <h3>Gourmet Beef Burger</h3>
+            <p>Angus beef patty, aged cheddar, caramelized onions, brioche bun</p>
+            <div class="price-order">
+              <span class="price">$16.99</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="reservations" id="reservations">
+    <div class="container">
+      <h2>Make a Reservation</h2>
+      <form class="reservation-form">
+        <div class="form-row">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-row">
+          <input type="tel" placeholder="Phone Number" required>
+          <select required>
+            <option value="">Number of Guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5+ Guests</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <input type="date" required>
+          <select required>
+            <option value="">Select Time</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="12:00">12:00 PM</option>
+            <option value="13:00">1:00 PM</option>
+            <option value="18:00">6:00 PM</option>
+            <option value="19:00">7:00 PM</option>
+            <option value="20:00">8:00 PM</option>
+          </select>
+        </div>
+        <textarea placeholder="Special Requests (Optional)"></textarea>
+        <button type="submit" class="btn primary">Book Table</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews">
+    <div class="container">
+      <h2>What Our Customers Say</h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Amazing food and excellent service! The pasta was absolutely delicious and the atmosphere was perfect for our anniversary dinner."</p>
+          <div class="reviewer">- Sarah Johnson</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best pizza in town! Fresh ingredients and authentic Italian flavors. Will definitely be coming back."</p>
+          <div class="reviewer">- Mike Chen</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Great family restaurant with something for everyone. The staff is friendly and the food is consistently excellent."</p>
+          <div class="reviewer">- Emily Rodriguez</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 TasteBite Restaurant. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#careers">Careers</a>
+      </div>
+    </div>
+  </footer></script>
+</body>
+</html>
